@@ -1,0 +1,13 @@
+# Build artifacts
+/_build/
+/deps/
+ara319
+*.ez
+
+# Mix
+/.fetch_date
+erl_crash.dump
+*.beam
+
+# Editor
+.elixir_ls/

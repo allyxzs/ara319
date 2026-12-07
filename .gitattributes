@@ -1,0 +1,5 @@
+# Garante que o GitHub detecte a linguagem do projeto.
+*.ex linguist-language=Elixir
+*.ex linguist-detectable=true
+*.exs linguist-language=Elixir
+*.exs linguist-detectable=true
